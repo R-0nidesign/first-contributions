@@ -190,7 +190,7 @@ David Dorian
 - [Abhinash Kumar Singh](https://github.com/abhinashbyte04) - My first open-source contribution!
 - [Kais Shaikh](https://github.com/kais7sys) - Here it goes!
 - [Anurag Bhanderi](https://github.com/AnuragBhanderi)
-- [Prakasam S](https://github.com/Prakasam001)
+- [Tobi Onikoyi](https://github.com/R-0nidesign) MY FIRST OPEN SOURCE CONTRIBUTION!!!
 - [Léo Ducruet](https://github.com/ducruetl) - The first contribution of many, I hope!
 - [Shyamsundar] (https://github.com/Shyamsundar1421-xlv)
 - [Ramla Hussain](https://github.com/RamlaHussain458) - My first open-source contribution! Super Excited!
